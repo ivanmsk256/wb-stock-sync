@@ -1,0 +1,26 @@
+.env
+.env.*
+!.env.example
+/node_modules/
+/dist/
+/.local/
+
+# Credentials and local exports
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+/sessions/
+/exports/
+*.jsonl
+*.zip
+
+# Build and local diagnostics
+/build/
+/coverage/
+*.tsbuildinfo
+*.log
+/logs/
+/.cache/
+.DS_Store

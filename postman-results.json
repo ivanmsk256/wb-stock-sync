@@ -1,0 +1,201 @@
+{
+  "ping": {
+    "content-api.essentq.ru": {
+      "statusCode": 200,
+      "response": {
+        "TS": "2026-12-05T17:56:34+03:00",
+        "Status": "OK"
+      }
+    },
+    "marketplace-api.essentq.ru": {
+      "statusCode": 200,
+      "response": {
+        "TS": "2026-12-05T18:01:57+03:00",
+        "Status": "OK"
+      }
+    }
+  },
+  "warehouses": {
+    "statusCode": 200,
+    "response": [
+      {
+        "name": "Склад Мытищи",
+        "officeId": 617,
+        "id": 358801,
+        "cargoType": 1,
+        "deliveryType": 1,
+        "isDeleting": false,
+        "isProcessing": false
+      },
+      {
+        "name": "Основной склад",
+        "officeId": 622,
+        "id": 132428,
+        "cargoType": 1,
+        "deliveryType": 1,
+        "isDeleting": false,
+        "isProcessing": false
+      }
+    ]
+  },
+  "pagination": {
+    "limit": 10,
+    "page1": {
+      "statusCode": 200,
+      "nmIDs": [
+        588781878,
+        109405765,
+        161236344,
+        330751390,
+        557451717,
+        236992818,
+        243295338,
+        287918864,
+        406592101,
+        322484504
+      ],
+      "cursor": {
+        "updatedAt": "2026-12-04T12:51:20.944544Z",
+        "nmID": 322484504,
+        "total": 10
+      }
+    },
+    "page2": {
+      "statusCode": 200,
+      "nmIDs": [
+        543675613,
+        575092225,
+        206000011,
+        431055050,
+        404673460,
+        212113104,
+        651136055,
+        785787142,
+        886827948,
+        440217133
+      ],
+      "cursor": {
+        "updatedAt": "2026-12-04T12:14:43.771676Z",
+        "nmID": 440217133,
+        "total": 10
+      }
+    },
+    "duplicateNmIDsAcrossPages": []
+  },
+  "barcodeSearch": {
+    "statusCode": 200,
+    "barcode": "2037312020417",
+    "response": {
+      "cards": [
+        {
+          "nmID": 658708218,
+          "imtID": 741471055,
+          "nmUUID": "8b4282fb-fd2f-4b41-a234-0a7c1cfc06ee",
+          "subjectID": 192,
+          "subjectName": "Футболки",
+          "vendorCode": "TS-0496",
+          "brand": "Тест",
+          "title": "Футболка тестовая 0496",
+          "description": "",
+          "needKiz": false,
+          "kizMarked": false,
+          "photos": [],
+          "wholesale": {
+            "enabled": false
+          },
+          "dimensions": {
+            "length": 0,
+            "width": 0,
+            "height": 0,
+            "weightBrutto": 0,
+            "isValid": false
+          },
+          "characteristics": [],
+          "sizes": [
+            {
+              "chrtID": 851815411,
+              "techSize": "S",
+              "wbSize": "44",
+              "skus": [
+                "2013270015641"
+              ]
+            },
+            {
+              "chrtID": 305595155,
+              "techSize": "M",
+              "wbSize": "46",
+              "skus": [
+                "2025154209275"
+              ]
+            },
+            {
+              "chrtID": 488166496,
+              "techSize": "L",
+              "wbSize": "48",
+              "skus": [
+                "2036275005547"
+              ]
+            },
+            {
+              "chrtID": 867920477,
+              "techSize": "XL",
+              "wbSize": "50",
+              "skus": [
+                "2092197255125",
+                "2037312020417"
+              ]
+            },
+            {
+              "chrtID": 687794308,
+              "techSize": "XXL",
+              "wbSize": "52",
+              "skus": [
+                "2021175337584"
+              ]
+            }
+          ],
+          "tags": [],
+          "createdAt": "2026-12-01T18:20:38.130971Z",
+          "updatedAt": "2026-12-03T23:47:22.607752Z"
+        }
+      ],
+      "cursor": {
+        "updatedAt": "2026-12-03T23:47:22.607752Z",
+        "nmID": 658708218,
+        "total": 1
+      }
+    }
+  },
+  "stocks": {
+    "warehouseId": 132428,
+    "statusCode": 200,
+    "request": {
+      "chrtIds": [
+        867920477
+      ]
+    },
+    "response": {
+      "stocks": [
+        {
+          "chrtId": 867920477,
+          "amount": 269
+        },
+        {
+          "chrtId": 867920477,
+          "amount": 269
+        }
+      ]
+    },
+    "responseHeaders": {
+      ":status": "200",
+      "Alt-Svc": "h3=\":443\"; ma=2592000",
+      "Content-Type": "application/json",
+      "Date": "Sat, 05 Dec 2026 15:02:59 GMT",
+      "Server": "uvicorn",
+      "Via": "1.1 Caddy",
+      "X-Ratelimit-Remaining": "0",
+      "X-Request-Id": "4386be12996f4b4a9f08ea2130ec4b9e",
+      "Content-Length": "80"
+    }
+  }
+}
