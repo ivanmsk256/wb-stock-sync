@@ -14,6 +14,7 @@ test('настройки по умолчанию совпадают с шабл�
     csvPath: resolve('stocks.csv'),
     statePath: resolve('.local/progress.json'),
     logPath: resolve('.local/sync.jsonl'),
+    dashboardPort: 8080,
     pollIntervalMs: 60_000,
     runTimeoutMs: 120_000,
     csvMaxAgeMs: 1_800_000,
